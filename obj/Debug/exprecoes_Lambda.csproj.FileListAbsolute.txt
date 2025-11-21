@@ -1,0 +1,7 @@
+C:\Users\Vitor\Desktop\Programacao\exprecoes_Lambda\bin\Debug\exprecoes_Lambda.exe.config
+C:\Users\Vitor\Desktop\Programacao\exprecoes_Lambda\bin\Debug\exprecoes_Lambda.exe
+C:\Users\Vitor\Desktop\Programacao\exprecoes_Lambda\bin\Debug\exprecoes_Lambda.pdb
+C:\Users\Vitor\Desktop\Programacao\exprecoes_Lambda\obj\Debug\exprecoes_Lambda.csproj.AssemblyReference.cache
+C:\Users\Vitor\Desktop\Programacao\exprecoes_Lambda\obj\Debug\exprecoes_Lambda.csproj.CoreCompileInputs.cache
+C:\Users\Vitor\Desktop\Programacao\exprecoes_Lambda\obj\Debug\exprecoes_Lambda.exe
+C:\Users\Vitor\Desktop\Programacao\exprecoes_Lambda\obj\Debug\exprecoes_Lambda.pdb
